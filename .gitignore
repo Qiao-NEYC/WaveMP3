@@ -1,0 +1,17 @@
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.spec
+*.bin
+*.ncm
+*.NCM
+*.mp3
+*.flac
+*.exe
+.env*
+.venv/
+.idea/
+.vscode/
+Thumbs.db
+WaveMP3-*-source.zip

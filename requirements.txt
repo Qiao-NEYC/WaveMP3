@@ -1,0 +1,6 @@
+mutagen==1.48.1
+tkinterdnd2==0.7.0
+imageio-ffmpeg==0.8.2
+pyinstaller==6.22.3
+pycryptodome==4.8.0
+pillow==11.3.0
