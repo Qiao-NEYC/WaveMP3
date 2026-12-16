@@ -2,6 +2,8 @@
 
 Windows 上的离线 NCM 批量转换工具。拖入文件或文件夹，选择保存位置，即可将支持的曲目保存为 MP3。
 
+[![下载最新版 EXE（Windows x64）](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%E7%89%88%20EXE-Windows%20x64-087F5B?style=for-the-badge)](https://github.com/Qiao-NEYC/WaveMP3/releases/latest/download/WaveMP3.exe)
+
 ![WaveMP3 的拖放界面](docs/preview.png)
 
 ## 使用
